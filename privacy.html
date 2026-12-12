@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — طربوش</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; line-height: 1.8; max-width: 760px; margin: 0 auto; padding: 16px; color: #1b1340; background: #fff; }
+    h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.6em; }
+    .en { direction: ltr; text-align: left; border-top: 2px solid #ddd; margin-top: 2.5em; padding-top: 1em; }
+    .todo { background: #fff3c4; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+<h1>سياسة الخصوصية — طربوش</h1>
+<p>آخر تحديث: <span class="todo">[التاريخ]</span></p>
+<p>طربوش لعبة جماعية تعمل في المتصفح كتطبيق ويب. هذه الصفحة تشرح ما البيانات التي تُستخدم، وأين تبقى، ومتى تخرج من جهازك.</p>
+
+<h2>1. البيانات التي تبقى على جهازك</h2>
+<ul>
+  <li>الاسم والصورة الشخصية والإعدادات (المظهر، اللغة، الصوت) تُحفظ في تخزين المتصفح على جهازك فقط.</li>
+  <li>الصور التي تستوردها من ألبومك إلى اللعبة تُحفظ محلياً على جهازك. لا تُرفع إلى خادم تابع لنا.</li>
+  <li>حالة الإذن (مثل: هل وافقت على سياسة الخصوصية، وهل أخفيت شريط الأذونات) تُحفظ محلياً.</li>
+  <li><span class="todo">[تأكيد قبل النشر]</span> قد تُحفظ مقاطع صوتية من ألعاب القراءة محلياً على جهازك.</li>
+</ul>
+
+<h2>2. الكاميرا والميكروفون</h2>
+<ul>
+  <li>تُستخدم الكاميرا في ألعاب تعتمد على تعابير الوجه والعينين والحواجب ووضع الوجه، وتُعالج الصورة داخل متصفحك على جهازك.</li>
+  <li>يُستخدم الميكروفون في ألعاب الصوت (مثل سباق القراءة ونفخ البالون). التسجيل يحدث داخل الجلسة فقط.</li>
+  <li>في بعض الألعاب الجماعية يُرسل بث الكاميرا أو الصوت <strong>مباشرةً بين أجهزة اللاعبين في الغرفة</strong> عبر WebRTC، ولا يمر عبر خادم يحفظه.</li>
+  <li>لا تُلتقط صور أو فيديو بشكل صامت. كل التقاط يحتاج منك ضغطة أو موافقة صريحة.</li>
+  <li>يطلب المتصفح إذن الكاميرا والميكروفون، ويمكنك سحبه في أي وقت من إعدادات الجهاز أو المتصفح.</li>
+</ul>
+
+<h2>3. الخدمات الخارجية التي يتصل بها التطبيق</h2>
+<ul>
+  <li><strong>خادم PeerJS للإشارة:</strong> لإنشاء اتصال بين اللاعبين. قد يرى عنوان IP الخاص بك ومعرّف الغرفة. <span class="todo">[حدد الخادم الذي تستخدمه]</span></li>
+  <li><strong>خادم TURN (Cloudflare Worker):</strong> لجلب بيانات الاتصال عند تعذّر الاتصال المباشر. لا يُرسل إليه اسمك أو صورتك.</li>
+  <li><strong>ويكيميديا كومنز:</strong> لجلب صور بتراخيص مفتوحة لبعض الألعاب، ويُرسل إليها كلمة البحث فقط.</li>
+  <li><strong>Google Storage وGoogle Fonts وCDN للمكتبات (cdnjs وjsDelivr وunpkg):</strong> لتحميل نموذج تتبع الوجه والخطوط والمكتبات البرمجية.</li>
+</ul>
+
+<h2>4. التحليلات</h2>
+<p>التحليلات معطّلة افتراضياً. لا يُرسل التطبيق أي بيانات استخدام إلى أي خادم إلا إذا فعّل المالك ذلك صراحة. <span class="todo">[أكد أن الإعداد الافتراضي في النسخة المنشورة معطّل]</span></p>
+
+<h2>5. الأطفال</h2>
+<p>التطبيق <span class="todo">[حدد الفئة العمرية المستهدفة]</span>. لا نجمع عن قصد بيانات من الأطفال دون موافقة ولي الأمر.</p>
+
+<h2>6. حقوقك</h2>
+<p>يمكنك حذف بياناتك المحلية من إعدادات المتصفح أو بحذف بيانات الموقع. لا توجد حسابات على خوادمنا، لذلك لا توجد بيانات شخصية لدينا لنحذفها.</p>
+
+<h2>7. التواصل</h2>
+<p>البريد الإلكتروني: <span class="todo">[أضف بريد الدعم]</span></p>
+
+<div class="en">
+<h1>Privacy Policy — Tarboosh</h1>
+<p>Last updated: <span class="todo">[date]</span></p>
+<p>Tarboosh is a group game that runs in the browser as a web app. This page explains what data is used, where it stays, and when it leaves your device.</p>
+<h2>1. Data kept on your device</h2>
+<ul>
+  <li>Your name, profile picture and settings (theme, language, sound) are stored in your browser's local storage on your device only.</li>
+  <li>Photos you import into the game are stored locally on your device. They are not uploaded to any server we operate.</li>
+  <li>Permission state flags (for example whether you accepted the privacy notice) are stored locally.</li>
+  <li><span class="todo">[Confirm before publishing]</span> Voice clips from reading games may be stored locally on your device.</li>
+</ul>
+<h2>2. Camera and microphone</h2>
+<ul>
+  <li>The camera is used by games that read facial expressions, eyes, eyebrows and face position. Image processing runs in your browser on your device.</li>
+  <li>The microphone is used by voice games (for example the reading game and the balloon game). Recording happens during the session only.</li>
+  <li>In some group games, camera or audio streams are sent <strong>directly between players' devices</strong> in the room over WebRTC. They do not pass through a server that stores them.</li>
+  <li>The game does not take photos or video silently. Every capture requires a tap or explicit consent.</li>
+  <li>The browser asks for camera and microphone permission, which you can revoke at any time in device or browser settings.</li>
+</ul>
+<h2>3. Third-party services</h2>
+<ul>
+  <li><strong>PeerJS signaling server:</strong> used to set up connections between players. It may see your IP address and the room ID. <span class="todo">[State which server is used]</span></li>
+  <li><strong>TURN credentials (Cloudflare Worker):</strong> fetched when a direct connection fails. Your name or photos are not sent there.</li>
+  <li><strong>Wikimedia Commons:</strong> used to load openly licensed images for some games. Only the search term is sent.</li>
+  <li><strong>Google Cloud Storage, Google Fonts and public CDNs (cdnjs, jsDelivr, unpkg):</strong> used to load the face-tracking model, fonts and libraries.</li>
+</ul>
+<h2>4. Analytics</h2>
+<p>Analytics is off by default. The app sends no usage data to any server unless the owner enables it. <span class="todo">[Confirm the shipped default]</span></p>
+<h2>5. Children</h2>
+<p><span class="todo">[Set the target audience]</span> We do not knowingly collect personal data from children without parental consent.</p>
+<h2>6. Your choices</h2>
+<p>You can delete local data from your browser's site settings. We run no accounts on our servers, so there is no server-side personal data to delete.</p>
+<h2>7. Contact</h2>
+<p>Email: <span class="todo">[add support email]</span></p>
+</div>
+</body>
+</html>

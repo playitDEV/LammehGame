@@ -1,0 +1,30 @@
+{
+  "packageId": "com.tarboosh.app",
+  "host": "REPLACE-with-your-domain.example",
+  "name": "طربوش — اللعبة الجماعية",
+  "launcherName": "طربوش",
+  "display": "standalone",
+  "orientation": "default",
+  "themeColor": "#2a0f73",
+  "navigationColor": "#2a0f73",
+  "navigationColorDark": "#2a0f73",
+  "navigationDividerColor": "#2a0f73",
+  "navigationDividerColorDark": "#2a0f73",
+  "backgroundColor": "#2a0f73",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "webManifestUrl": "https://REPLACE-with-your-domain.example/manifest.json",
+  "iconUrl": "https://REPLACE-with-your-domain.example/icons/icon-512.png",
+  "maskableIconUrl": "https://REPLACE-with-your-domain.example/icons/icon-512-maskable.png",
+  "appVersionCode": 1,
+  "appVersion": "1.0.0",
+  "fallbackType": "customtabs",
+  "features": {
+    "locationDelegation": { "enabled": false },
+    "playBilling": { "enabled": false }
+  },
+  "minSdkVersion": 21,
+  "targetSdkVersion": 36,
+  "enableSiteSettingsShortcut": true,
+  "signingKey": { "path": "./android.keystore", "alias": "tarboosh" }
+}
