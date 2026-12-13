@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>سياسة الخصوصية | طربوش TARBOOSH</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#151d31;--text:#f4f6fb;--muted:#b9c3d6;--accent:#f5c542;--line:#2b3852}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.85}
+main{width:min(900px,92%);margin:32px auto 60px}header,.policy{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:18px}
+h1{margin:0 0 6px;color:var(--accent);font-size:clamp(1.7rem,5vw,2.4rem)}h2{font-size:1.18rem;color:var(--accent);margin:24px 0 8px}
+p,li{color:var(--text)}.muted,small{color:var(--muted)}.lang{direction:ltr;text-align:left}a{color:#8fc7ff}ul{padding-inline-start:24px}.lang ul{padding-left:24px}.contact{font-weight:700;overflow-wrap:anywhere}
+@media(min-width:700px){header,.policy{padding:30px}}
+</style></head>
+<body><main>
+<header><h1>سياسة الخصوصية — طربوش</h1><p class="muted">آخر تحديث: 13 ديسمبر 2026</p>
+<p>طربوش لعبة جماعية عائلية تعمل عبر المتصفح كتطبيق ويب. توضّح هذه السياسة البيانات التي تستخدمها اللعبة، وكيفية التعامل معها، والخدمات الخارجية التي قد تتصل بها.</p></header>
+<section class="policy">
+<h2>1. البيانات التي تبقى على جهازك</h2>
+<ul>
+<li>قد يُحفظ اسم اللاعب وصورته الشخصية وإعداداته، مثل المظهر واللغة والصوت، في تخزين المتصفح على جهازه.</li>
+<li>الصور التي يختارها اللاعب من ألبوم جهازه لا تُرفع إلى خادم تديره طربوش لمجرد اختيارها داخل اللعبة.</li>
+<li>قد تُحفظ محلياً بعض إعدادات اللعبة، مثل تفضيلات الاستخدام وحالة الموافقة على سياسة الخصوصية.</li>
+<li>لا تحفظ اللعبة التسجيلات الصوتية الناتجة عن ألعاب القراءة على هاتف اللاعب. يُستخدم التسجيل أثناء الجولة لتنفيذ ميزة اللعبة، ثم ينتهي استخدامه مع الجلسة.</li>
+</ul>
+<h2>2. الكاميرا والميكروفون والصور المؤقتة</h2>
+<ul>
+<li>تستخدم بعض الألعاب الكاميرا لتحليل تعابير الوجه والعينين والحواجب ووضعية الوجه، ويُنفّذ تحليل الوجه داخل متصفح اللاعب على جهازه.</li>
+<li>في بعض التحديات، تلتقط اللعبة صورة مؤقتة للاعب قبل اللعبة أو أثناء التحدي عندما تكون الصورة مطلوبة لتنفيذ طريقة اللعب، مثل تحديات تركيب الصورة أو عرض لقطات الجولة.</li>
+<li>وفق تصميم اللعبة، تُستخدم هذه الصورة مؤقتاً داخل الجلسة/الغرفة، وقد تظهر في ألبوم الجولة للاعبين وفق إعدادات الغرفة. لا تُرسل الصورة إلى خادم تخزين تابع لطربوش، وتُزال من ذاكرة الجلسة عند إغلاق الغرفة أو بدء جلسة جديدة.</li>
+<li>تستخدم بعض الألعاب الميكروفون، مثل ألعاب القراءة ونفخ البالون. التسجيل مخصص لتنفيذ الجولة، ولا تحفظ اللعبة المقاطع الصوتية على هاتف اللاعب.</li>
+<li>في الألعاب التي تتطلب مشاركة صوت أو فيديو بين اللاعبين، قد تنتقل الوسائط مباشرة بين أجهزة المشاركين عبر WebRTC. وقد تستخدم اتصالات WebRTC خوادم ترحيل شبكي عند تعذّر الاتصال المباشر؛ وهذا يختلف عن حفظ الصور أو التسجيلات في خادم تخزين تابع لطربوش.</li>
+<li>يطلب المتصفح إذن الكاميرا أو الميكروفون عند الحاجة. ويمكن للاعب سحب الإذن من إعدادات الجهاز أو المتصفح.</li>
+</ul>
+<h2>3. الخدمات الخارجية</h2>
+<ul>
+<li><strong>PeerJS signaling:</strong> تستخدم اللعبة خدمة PeerJS الافتراضية لإعداد الاتصالات بين اللاعبين، إذ لا يحدد الإصدار الحالي خادم PeerJS خاصاً. قد تعالج خدمة الإشارة عنوان IP ومعرّفات الاتصال اللازمة لإنشاء الاتصال.</li>
+<li><strong>Cloudflare Worker الخاص بإعدادات ICE/TURN:</strong> تتصل اللعبة بعنوان العامل البرمجي <code>https://wild-wood-8fa3.zainmusatat.workers.dev/ice</code> لجلب إعدادات الاتصال وبيانات ICE/TURN عند الحاجة. هذا العامل يزوّد اللعبة بإعدادات الاتصال، وليس هو بحد ذاته خادم إدارة الغرف أو خادم حفظ الصور.</li>
+<li><strong>Wikimedia Commons:</strong> قد تُستخدم لجلب صور مفتوحة الترخيص لبعض الألعاب؛ وقد يُرسل إليها مصطلح البحث.</li>
+<li><strong>Google Fonts وGoogle Cloud Storage وشبكات CDN العامة</strong> مثل cdnjs وjsDelivr وunpkg: قد تُستخدم لتحميل الخطوط والمكتبات البرمجية ونموذج تتبع الوجه. عند تحميل هذه الموارد، قد تتلقى الجهات المزودة معلومات الاتصال التقنية المعتادة، مثل عنوان IP.</li>
+</ul>
+<h2>4. التحليلات</h2><p>التحليلات معطّلة افتراضياً في النسخة المنشورة بحسب إعدادات مالك اللعبة. لا يُقصد إرسال بيانات استخدام لأغراض التحليلات ما لم يفعّل المالك خدمة تحليلية بشكل صريح في إصدار لاحق. إذا تغيّر ذلك، يجب تحديث هذه السياسة قبل تفعيلها.</p>
+<h2>5. الأطفال والعائلات</h2><p>طربوش لعبة جماعية بطابع عائلي ومناسبة لجمهور عام. ينبغي للأطفال استخدام اللعبة بإشراف ولي الأمر، خصوصاً عند استخدام الكاميرا أو الميكروفون أو مشاركة الغرف والروابط. لا تطلب اللعبة إنشاء حساب شخصي على خادم تابع لطربوش.</p>
+<h2>6. خياراتك وحقوقك</h2><ul>
+<li>يمكنك إيقاف أذونات الكاميرا والميكروفون من إعدادات المتصفح أو الجهاز.</li>
+<li>يمكنك حذف البيانات المحلية من إعدادات المتصفح عبر حذف بيانات الموقع.</li>
+<li>لا تدير طربوش حسابات شخصية على خادم خاص بها ضمن إصدار اللعبة هذا. ومع ذلك، قد تحتفظ الخدمات الخارجية ببيانات الاتصال التقنية وفق سياساتها الخاصة.</li>
+</ul>
+<h2>7. التواصل</h2><p>للاستفسارات المتعلقة بالخصوصية: <a class="contact" href="mailto:support.taboosh@gmail.com">support.taboosh@gmail.com</a></p>
+</section>
+<section class="policy lang" lang="en">
+<h1>Privacy Policy — Tarboosh</h1><p class="muted">Last updated: December 13, 2026</p>
+<p>Tarboosh is a family-friendly group game that runs in a browser as a web app. This policy explains what information the game uses, how it is handled, and which third-party services it may contact.</p>
+<h2>1. Data kept on your device</h2><ul>
+<li>Your player name, profile picture and settings, such as theme, language and sound, may be stored in your browser on your device.</li>
+<li>Photos you select from your device's album are not uploaded to a server operated by Tarboosh merely because you select them in the game.</li>
+<li>Some game preferences and consent states, such as whether you accepted this privacy policy, may be stored locally.</li>
+<li>Tarboosh does not save voice recordings from reading games to the player's phone. A recording is used during the round to provide the game feature and its use ends with the session.</li>
+</ul>
+<h2>2. Camera, microphone and temporary photos</h2><ul>
+<li>Some games use the camera to analyze facial expressions, eyes, eyebrows and face position. Face analysis is performed in the player's browser on the player's device.</li>
+<li>For certain challenges, the game takes a temporary player photo before or during a challenge when an image is needed for gameplay, such as a photo-puzzle challenge or the round photo display.</li>
+<li>Under the game's current design, this photo is used temporarily in the active session/room and may appear in the round album for players, depending on room settings. It is not sent to a Tarboosh-operated photo-storage server and is cleared from session memory when the room is closed or a new session starts.</li>
+<li>Some games use the microphone, including reading and balloon games. Recording is used to run the round; Tarboosh does not save these audio clips to the player's phone.</li>
+<li>In games that require audio or video sharing between players, media may be sent directly between participants' devices using WebRTC. WebRTC connections may use network relay services if a direct connection is unavailable. This is different from storing photos or recordings on a Tarboosh-operated storage server.</li>
+<li>Your browser requests camera or microphone permission when needed. You can revoke permission in your device or browser settings.</li>
+</ul>
+<h2>3. Third-party services</h2><ul>
+<li><strong>PeerJS signaling:</strong> The game uses the default PeerJS service to set up player connections; the current version does not specify a custom PeerJS server. The signaling service may process your IP address and connection identifiers needed to establish a connection.</li>
+<li><strong>Cloudflare Worker for ICE/TURN configuration:</strong> The game contacts <code>https://wild-wood-8fa3.zainmusatat.workers.dev/ice</code> to retrieve connection and ICE/TURN configuration when needed. This worker provides connection configuration; it is not itself the room-management backend or a photo-storage server.</li>
+<li><strong>Wikimedia Commons:</strong> May be used to retrieve openly licensed images for some games; a search term may be sent.</li>
+<li><strong>Google Fonts, Google Cloud Storage and public CDNs</strong> such as cdnjs, jsDelivr and unpkg may be used to load fonts, software libraries and the face-tracking model. These providers may receive ordinary technical connection information, such as your IP address.</li>
+</ul>
+<h2>4. Analytics</h2><p>Analytics are disabled by default in the published version, according to the game owner's settings. Usage data is not intended to be sent for analytics unless the owner explicitly enables an analytics service in a future version. If this changes, this policy should be updated before analytics are enabled.</p>
+<h2>5. Children and families</h2><p>Tarboosh is a family-friendly group game intended for a general audience. Children should use the game with parental or guardian supervision, especially when using the camera, microphone, rooms or invitation links. The game does not require players to create personal accounts on a Tarboosh-operated server.</p>
+<h2>6. Your choices and rights</h2><ul>
+<li>You can disable camera and microphone permissions in your browser or device settings.</li>
+<li>You can delete local data through your browser's site settings by clearing the site's data.</li>
+<li>Tarboosh does not operate personal player accounts on its own server in this version. Third-party services may nevertheless retain technical connection data under their own policies.</li>
+</ul>
+<h2>7. Contact</h2><p>For privacy questions: <a class="contact" href="mailto:support.taboosh@gmail.com">support.taboosh@gmail.com</a></p>
+</section></main></body></html>
